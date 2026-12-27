@@ -52,6 +52,10 @@
 
 <div align="center">
 
+  <a href="https://jonannvictor.github.io/Portifolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0A192F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+  </a>
+
   <a href="https://www.linkedin.com/in/jonann-victor-moreira-cardoso/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
