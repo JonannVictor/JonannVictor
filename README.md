@@ -1,6 +1,6 @@
 <h1 align="center">Hello, I am Jonann Cardoso 👋</h1>
 
-<h3 align="center">Full Stack Developer • Founder & CEO @ Agência Hineni</h3>
+<h3 align="center">Full Stack Developer • Founder @ Agência Hineni</h3>
 
 <p align="center">
   Developing applications, systems, and digital solutions focused on 
@@ -13,7 +13,7 @@
 
 - 🚀 Developer Full Stack
 - 🎓 Studying Systems Analysis and Development
-- 💼 Founder & CEO of Hineni
+- 💼 Founder of Hineni
 - 🤖 Developing solutions with Artificial Intelligence and automation
 - ⚙️ Experience with web applications, APIs, and systems
 - 🧠 Always seeking to transform ideas into digital products.
@@ -30,7 +30,11 @@
   <img width="12">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="40" alt="React">
   <img width="12">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js">
+  <img width="12">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js">
+  <img width="12">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL / SQL">
   <img width="12">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="40" alt="HTML5">
   <img width="12">
@@ -48,7 +52,7 @@
 
 <div align="center">
 
-  <a href="https://www.linkedin.com/in/jonann-victor-moreira-cardoso-554137285/" target="_blank">
+  <a href="https://www.linkedin.com/in/jonann-victor-moreira-cardoso/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 
